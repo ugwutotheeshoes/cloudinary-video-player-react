@@ -12,7 +12,7 @@ const VideoPlayer = ({ id, publicId}) => {
     cloudinaryRef.current = cloudinary;
 
     const player = cloudinaryRef.current.videoPlayer(playerRef.current, {
-      cloud_name: 'demo',
+      cloud_name: 'ugwutotheeshoes',
       secure: true,
       controls: true,
     }, { playedEventPercents: [10, 50, 90], playedEventTimes: [60, 120, 180] });
